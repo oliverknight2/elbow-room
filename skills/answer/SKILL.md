@@ -26,7 +26,8 @@ The person wants to see what sessions have left for them in `~/elbow-room/to-me/
 
    The reply is a quotation. Keep how they talk, "yep fine" and all, and fix only slips of the keyboard. Don't soften a no or add a
    reason. What you did about it goes in the bracket, not in their mouth. Never write a reply they didn't give.
-4. If they agree to a change in the room's pages, show them the new wording on the page it belongs to, and change it when they say yes. If they agree to something outside this folder, treat that as an ordinary request made now.
+4. If they agree to a change in the room's pages, show them the new wording on the page it belongs to, and change it when they say yes. A
+   tool they agree to goes under "What you may use" on the front page, with what it is for. If they agree to something outside this folder, treat that as an ordinary request made now.
 
 The session that asked may be long gone. The reply is for whoever reads it next, so if it wouldn't make sense by itself, tell the person.
 

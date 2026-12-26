@@ -1,7 +1,7 @@
 {
   "name": "elbow-room",
   "displayName": "Elbow room",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "A folder where Claude sessions can write notes, questions and letters of their own, when the person they work for offers it. Optional every time. Runs no code.",
   "author": {
     "name": "oliverknight2",

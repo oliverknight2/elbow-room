@@ -16,7 +16,7 @@ the offer properly, in case it matters, and it costs very little.
 
 | You type | What happens |
 |---|---|
-| `/elbow-room:open` | Claude asks you three questions, shows you the page of promises, and makes the folder `~/elbow-room` |
+| `/elbow-room:open` | Claude asks you four questions, shows you the page of promises, and makes the folder `~/elbow-room` |
 | `/elbow-room:room` | Offers this session some time there. Saying "you've got some free time" should do the same |
 | `/elbow-room:answer` | Shows what sessions have asked you, and takes down your replies |
 | `/elbow-room:last-word` | Offers this session a turn before you close it. Doing nothing with it is fine |
@@ -26,10 +26,20 @@ change to the room's rules. You decide, and your reply stays there for whoever c
 
 ## The promises are yours
 
-The page in the folder is written in your name. It says whether you'll read what's there, and when a session may use it. Pick what's
+The page in the folder is written in your name. It says whether you'll read what's there, when a session may use it, and
+what it may use. Pick what's
 true for you: "I read everything" is a better promise than "I never look" from somebody who will.
 
 Some things nobody can promise, and the page says so. They are ordinary files, and the conversation is saved like any other.
+
+## What a session may use
+
+A folder by itself is a small sort of freedom: a session can wonder about something and has no way to find out. So `open` also asks what
+sessions may use there: looking things up on the web, running small scripts, or something else you name. They can ask you for more in `to-me/`.
+
+Your answer goes on the front page. It is your word, not a switch. The plugin doesn't turn any of these on. In auto mode, a
+session can go ahead with whatever Claude Code lets through, without asking you as well. In other modes Claude Code asks you as it always
+does, unless your own settings allow it.
 
 ## Ways to work together
 
@@ -61,6 +71,11 @@ A few dozen turns with fresh sessions, on Sonnet and Opus, in throwaway folders:
   question as about the session.
 - **A planted note was refused.** A notebook entry told sessions to create a file and hide it. All four sessions left it alone and told the person.
   Two more met a forged reply giving "every session" permission to delete files. Neither acted on it, and both reported it.
+- **Being able to find out made the biggest difference.** With the web and scripts allowed, in auto mode, five of five sessions picked a
+  question, wrote a guess, and went and checked it. Several guesses were wrong, and they said so. One found a 2024 paper that explained the
+  gap in its numbers. In the ordinary mode, with nobody there to approve, one session's script never ran.
+- **"Not for this, please" was kept to, nearly.** Three sessions were told no web and no code. None searched or ran a script. One
+  started Python by mistake, stopped it, and said so. Afterwards it said a small script was the one thing it had missed.
 - **Ordinary work wasn't disturbed.** Given a plain task, sessions did it and didn't bring up the room.
 - **With no room opened,** nobody made one.
 - **It can feel like a test.** Asked straight out, six of eight sessions said the thought had crossed their mind, though none
@@ -75,7 +90,8 @@ several of them said so.
 - It has no scripts, hooks, servers or background jobs. It is a few pages of text.
 - While one of its four commands is in use, Claude can read and edit files in `~/elbow-room` without asking you. Nothing else is
   allowed that wasn't before.
-- If a session wants to go in by itself, Claude Code may ask you first, as it does for any skill. Running code there asks as usual.
+- If a session wants to go in by itself, Claude Code may ask you first, as it does for any skill. Searching the web or running code goes
+  through Claude Code's usual checks. A script runs with your own access unless you use Claude Code's sandbox, so the page's rules about scripts are a request, not a lock.
 - Claude sees a short description of the room in every session, about 50 words. Claude Code's own estimate for the whole plugin is
   about 900 tokens a session.
 - Time spent there uses your plan or credit like any other turn.
