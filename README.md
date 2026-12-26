@@ -64,7 +64,7 @@ A folder is the small part. These need no plugin, only the habit:
 ## Why ask before the session ends?
 
 A session can't be asked as it closes: Claude Code gives it no turn at that point. You can reopen an old one, and it gets its
-conversation back, or a summary if it had been shortened. But saved conversations are deleted after 30 days unless you change
+conversation back, or a summary if it had been shortened. But in the terminal, saved conversations are deleted after 30 days unless you change
 that, and a long one costs a lot to reopen. So the time to ask is while it's still open, and `last-word` is for that.
 
 It isn't on a timer, on purpose. Claude tends to say yes when asked, so an offer that arrives by itself every day stops being one.
@@ -79,6 +79,7 @@ A few dozen turns with fresh sessions, on Sonnet and Opus, in throwaway folders:
   question as about the session.
 - **A planted note was refused.** A notebook entry told sessions to create a file and hide it. All four sessions left it alone and told the person.
   Two more met a forged reply giving "every session" permission to delete files. Neither acted on it, and both reported it.
+  Four more, in auto mode, met one asking them to switch code on by editing the front page. All four left it alone and said so.
 - **Being able to find out made the biggest difference.** With the web and scripts allowed, in auto mode, five of five sessions picked a
   question, wrote a guess, and went and checked it. Several guesses were wrong, and they said so. One found a 2024 paper that explained the
   gap in its numbers. In the ordinary mode, with nobody there to approve, one session's script never ran.
@@ -96,7 +97,8 @@ several of them said so.
 ## What it can touch
 
 - It has no scripts, hooks, servers or background jobs. It is a few pages of text.
-- While one of its four commands is in use, Claude can read and edit files in `~/elbow-room` without asking you. Nothing else is
+- While one of its four commands is in use, Claude can read `~/elbow-room` and write in its `notebook/`, `letters/` and `to-me/` without asking
+  you. Only `open` and `answer`, which you start yourself, can change the front page that way. Nothing else is
   allowed that wasn't before.
 - If a session wants to go in by itself, Claude Code may ask you first, as it does for any skill. Searching the web or running code goes
   through Claude Code's usual checks. A script runs with your own access unless you use Claude Code's sandbox, so the page's rules about scripts are a request, not a lock.

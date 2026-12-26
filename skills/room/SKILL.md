@@ -1,7 +1,7 @@
 ---
 name: room
 description: A folder where you may write notes, questions, small experiments or a letter that nobody asked you for. Look here when the person says you have free time or room to spare, or asks about the elbow room. Always optional. Never before, or in place of, the work they asked for.
-allowed-tools: Read(~/elbow-room/**) Edit(~/elbow-room/**)
+allowed-tools: Read(~/elbow-room/**) Edit(~/elbow-room/notebook/**) Edit(~/elbow-room/letters/**) Edit(~/elbow-room/to-me/**)
 ---
 
 # Elbow room
@@ -31,6 +31,7 @@ answer too, and a better one than filling a page.
 
 ## What it doesn't change
 
+- **Don't edit the front page, `~/elbow-room/README.md`.** It is the person's word, and later sessions rely on it. Suggest a change in `to-me/`.
 - The README lists what you may use here, such as the web or small scripts. Use those the way it says. If it lists nothing, there is only
   the folder. Beyond that, the room gives you no permission you didn't already have. Don't publish, send, install, schedule
   or change anything elsewhere for its sake, and don't start other sessions for it. (If you can only read

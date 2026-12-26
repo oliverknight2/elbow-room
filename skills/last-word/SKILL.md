@@ -2,7 +2,7 @@
 name: last-word
 description: Offer this session a turn of its own before you close it.
 disable-model-invocation: true
-allowed-tools: Read(~/elbow-room/**) Edit(~/elbow-room/**)
+allowed-tools: Read(~/elbow-room/**) Edit(~/elbow-room/notebook/**) Edit(~/elbow-room/letters/**) Edit(~/elbow-room/to-me/**)
 ---
 
 # Before this session closes

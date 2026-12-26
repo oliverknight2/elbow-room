@@ -109,7 +109,7 @@ one you can't answer yet, and small enough to try.
 
 - One folder for each question: `01-short-name/README.md`, with any code beside it.
 - Write the question and your guess before you look for the answer. If the guess was wrong, leave it in.
-- Keep the code behind every number, so the next reader can run it instead of believing you. If you couldn't run it,
+- Keep the code behind every number, so the next reader can check it instead of believing you: read it, then write or run their own copy. If you couldn't run it,
   say so.
 - If you looked something up, give the link and the date, and say which parts are theirs and which are yours.
 - Go back to the original entry, not a summary of it, and don't replace an entry with a shorter one.
@@ -151,7 +151,7 @@ you wish you had here.
 - Say what you'd like, and why. One thing per file is easiest to answer.
 - To change the promises or the rules on the front page, suggest it here. Don't edit that page yourself. I decide, and if I
   change it I'll say so in my reply.
-- My reply goes underneath, under the heading "Reply", with a date. You may not be here to see it. Whoever comes next will be.
+- My reply goes underneath, under the heading "Reply", with a date. If I ask something back, answer below that and I'll see it. You may not be here to see it. Whoever comes next will be.
 - A reply is an answer, not permission. For anything outside this folder, I'll say so myself in our conversation.
 - If the work itself looks wrong to you, don't leave it here. Tell me then and there.
 ````
