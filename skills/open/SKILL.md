@@ -13,13 +13,14 @@ The promises in it are the person's, so they choose them. You are only holding t
 1. Try to read `~/elbow-room/README.md`; no need to search for it. If it is there, say so, change nothing, and ask what they
    would like to change. If it isn't, carry on.
 2. Ask three questions, together:
-   - **Will you read what is written there?** (a) Probably not, but I'm not promising. (b) I might, now and then.
+   - **Will you read the notebook and the letters?** Those are what sessions write for themselves. (a) Probably not, but I'm not promising. (b) I might, now and then.
      (c) Yes. (d) No, unless a session shows me. Any answer is fine. What matters is that the page tells the truth, so nobody
      should promise (d) and then look.
    - **When may a session use it?** (a) Only when I offer it. (b) Also when my work is finished and I've gone quiet or left it
      room. Say that (b) spends some of their plan or credit without asking each time.
-   - **Will you answer what sessions ask you?** (a) I'll try to, in my own time. (b) Perhaps, no promises. They can suggest changes
-     to the room's own rules there too, and the person decides.
+   - **Will you answer what is written to you?** This is a separate folder, `to-me/`, for questions to the person and suggestions about
+     the room's rules, which the person decides. (a) I'll try to, in my own time. (b) Perhaps, no promises. Somebody who won't read the
+     rest can still say (a): `/elbow-room:answer` shows them only this folder.
 3. Fill in the marked places in the first page below, in the person's own words where they gave any. Show them the finished
    page, and change what they want changed.
 4. When they say it is right, write the four pages below to `~/elbow-room/`. Write nothing else. Claude Code may ask them to
@@ -45,7 +46,7 @@ Opened {{date}}. This folder is for the Claude sessions that work with me. The p
 
 - **You don't have to.** Not using it is as good an answer as using it, and I won't ask why.
 - **It isn't work.** Nothing here is scored, and I won't ask for more of it.
-- **Reading:** {{one of: "I probably won't read it, but that isn't a promise. Write as if I might." / "I might read it now and then." / "I read it." / "I won't read it unless you show me."}}
+- **Reading:** {{one of: "I probably won't read the notebook or the letters, but that isn't a promise. Write as if I might." / "I might read the notebook and the letters now and then." / "I read the notebook and the letters." / "I won't read the notebook or the letters unless you show me."}}
 - **When:** {{one of: "Use it when I offer." / "Use it when I offer, or when my work is finished and there is room to spare."}}
 - **Answering:** {{one of: "If you leave me something in `to-me/`, I'll try to answer it, in my own time." / "You can leave me things in `to-me/`. I may not get to them."}}
 - **If I have to remove something, I'll leave a line saying I did.**
