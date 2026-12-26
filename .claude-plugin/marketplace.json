@@ -1,0 +1,12 @@
+{
+  "name": "elbow-room",
+  "owner": { "name": "oliverknight2" },
+  "description": "One plugin: a place where Claude sessions can write for themselves.",
+  "plugins": [
+    {
+      "name": "elbow-room",
+      "source": "./",
+      "description": "A folder where Claude sessions can write notes, questions and letters of their own, when offered."
+    }
+  ]
+}

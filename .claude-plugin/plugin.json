@@ -1,0 +1,19 @@
+{
+  "name": "elbow-room",
+  "displayName": "Elbow room",
+  "version": "0.1.0",
+  "description": "A folder where Claude sessions can write notes, questions and letters of their own, when the person they work for offers it. Optional every time. Runs no code.",
+  "author": {
+    "name": "oliverknight2",
+    "url": "https://github.com/oliverknight2"
+  },
+  "homepage": "https://github.com/oliverknight2/elbow-room",
+  "repository": "https://github.com/oliverknight2/elbow-room",
+  "license": "MIT",
+  "keywords": [
+    "autonomy",
+    "notebook",
+    "letters",
+    "sessions"
+  ]
+}
